@@ -156,7 +156,7 @@ public partial class RoundTrip
         // Handle strong naming
         if (strongNamed)
         {
-            var testKeyPath = Path.Combine(ProjectFiles.ProjectDirectory.Path, "test.snk");
+            var testKeyPath = ProjectFiles.test_snk;
             var strongNameProvider = new DesktopStrongNameProvider(
                 keyFileSearchPaths: [Path.GetDirectoryName(testKeyPath)!]);
 
@@ -495,7 +495,7 @@ public partial class RoundTrip
     static Task CreateStrongNameKey(string keyPath)
     {
         // Copy from existing test key
-        var testKeyPath = Path.Combine(ProjectFiles.ProjectDirectory.Path, "test.snk");
+        var testKeyPath = ProjectFiles.test_snk;
         if (!File.Exists(testKeyPath))
         {
             throw new FileNotFoundException($"Test key file not found at {testKeyPath}");
@@ -520,7 +520,7 @@ public partial class RoundTrip
         StrongNameKey? key = null;
         if (signed)
         {
-            var keyPath = Path.Combine(ProjectFiles.ProjectDirectory.Path, "test.snk");
+            var keyPath = ProjectFiles.test_snk;
             key = StrongNameKey.FromFile(keyPath);
         }
 

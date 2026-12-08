@@ -2,7 +2,7 @@
 public class StreamingAssemblyModifierTests
 {
     static string binDirectory = Path.GetDirectoryName(typeof(StreamingAssemblyModifierTests).Assembly.Location)!;
-    static string keyFilePath = Path.Combine(ProjectFiles.ProjectDirectory.Path, "test.snk");
+    static string keyFilePath = ProjectFiles.test_snk;
 
     [Fact]
     public void CanOpenAndReadAssemblyName()

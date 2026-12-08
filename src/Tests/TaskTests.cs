@@ -4,7 +4,7 @@ using Microsoft.Build.Framework;
 public class TaskTests
 {
     static string binDirectory = Path.GetDirectoryName(typeof(TaskTests).Assembly.Location)!;
-    static string testKeyFile = Path.Combine(ProjectFiles.ProjectDirectory.Path, "test.snk");
+    static string testKeyFile = ProjectFiles.test_snk;
 
     [Fact]
     public void Execute_WithValidInputs_ReturnsTrue()

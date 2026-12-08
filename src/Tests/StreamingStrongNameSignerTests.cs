@@ -2,7 +2,7 @@
 public class StreamingStrongNameSignerTests
 {
     static string binDirectory = Path.GetDirectoryName(typeof(StreamingStrongNameSignerTests).Assembly.Location)!;
-    static string keyFilePath = Path.Combine(ProjectFiles.ProjectDirectory.Path, "test.snk");
+    static string keyFilePath = ProjectFiles.test_snk;
 
     // -------------------------------------------------------------------------
     // SignFile — basic happy path

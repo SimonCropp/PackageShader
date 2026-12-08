@@ -46,7 +46,7 @@ public class ShaderTests
         string? keyFile = null;
         if (sign)
         {
-            keyFile = Path.Combine(ProjectFiles.ProjectDirectory.Path, "test.snk");
+            keyFile = ProjectFiles.test_snk;
         }
 
         var namesToShade = assemblyFiles

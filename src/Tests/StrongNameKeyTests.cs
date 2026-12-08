@@ -1,6 +1,6 @@
 public class StrongNameKeyTests
 {
-    static string keyFilePath = Path.Combine(ProjectFiles.ProjectDirectory.Path, "test.snk");
+    static string keyFilePath = ProjectFiles.test_snk;
 
     [Fact]
     public void FromFile_ParsesPublicExponent()
