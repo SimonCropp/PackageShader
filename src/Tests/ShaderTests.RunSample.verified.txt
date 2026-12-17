@@ -10,5 +10,5 @@ AssemblyToInclude
 AssemblyToInclude
 AssemblyWithResources: ResourceValue
 ,
-  StandardError: 
+  StandardError:
 }
